@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Missão Fundamentos da Inteligência - Jogador</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1 id="gameTitle">Missão Fundamentos da Inteligência</h1>
+      <!-- Login form -->
+      <div id="loginForm">
+        <h2>Entrar no Jogo</h2>
+        <input type="text" id="playerName" placeholder="Digite seu nome" />
+        <br /><br />
+        <label for="avatarSelect">Escolha um avatar: </label>
+        <select id="avatarSelect">
+          <option value="👮">👮 Policial</option>
+          <option value="🕵️">🕵️ Detetive</option>
+          <option value="🚓">🚓 Viatura</option>
+          <option value="🔎">🔎 Lupa</option>
+          <option value="🎯">🎯 Alvo</option>
+        </select>
+        <br /><br />
+        <button id="joinBtn">Entrar</button>
+      </div>
+      <!-- Game area -->
+      <div id="gameArea" class="hidden">
+        <div id="phaseTitle"></div>
+        <div id="questionContainer"></div>
+        <div id="scoreboard">
+          <h3>Ranking</h3>
+          <table id="rankingTable">
+            <thead>
+              <tr>
+                <th>Posição</th>
+                <th>Jogador</th>
+                <th>Pontos</th>
+              </tr>
+            </thead>
+            <tbody id="rankingBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+    <!-- Overlay for pause -->
+    <div id="pauseOverlay" class="overlay hidden">Jogo Pausado</div>
+    <!-- Popup message -->
+    <div id="popup" class="overlay hidden">
+      <div id="popupMessage">
+        <span id="popupText"></span>
+        <br />
+        <button id="popupClose">Fechar</button>
+      </div>
+    </div>
+    <script src="/player.js"></script>
+  </body>
+</html>

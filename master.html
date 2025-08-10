@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Painel do Mestre</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="https://cdn.socket.io/4.6.1/socket.io.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Painel do Mestre - Missão Fundamentos da Inteligência</h1>
+      <div id="masterControls">
+        <button id="startGame">Iniciar Jogo</button>
+        <button id="pauseGame">Pausar</button>
+        <button id="resumeGame">Retomar</button>
+        <button id="endGame">Encerrar</button>
+        <button id="nextPhase">Liberar Próxima Fase</button>
+        <button id="exportRanking">Exportar Ranking PDF</button>
+      </div>
+      <div id="messageArea" style="margin-top: 10px;">
+        <input type="text" id="popupInput" placeholder="Enviar pop-up para jogadores" style="width: 70%;" />
+        <button id="sendPopup">Enviar</button>
+      </div>
+      <div id="qrCode"></div>
+      <div id="phaseList"></div>
+      <div id="rankingTable">
+        <h3>Ranking em tempo real</h3>
+        <table>
+          <thead>
+            <tr><th>Posição</th><th>Jogador</th><th>Pontos</th></tr>
+          </thead>
+          <tbody id="masterRankingBody"></tbody>
+        </table>
+      </div>
+    </div>
+    <script src="/master.js"></script>
+  </body>
+</html>

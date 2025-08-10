@@ -1,0 +1,516 @@
+{
+  "game": {
+    "title": "Missão Fundamentos da Inteligência",
+    "palette": { "primary": "#183EFF", "secondary": "#000000" },
+    "scoring": { "baseCorrect": 10, "streakBonusAfter": 2, "streakBonus": 5, "speedBonusSeconds": 7, "speedBonus": 3 },
+    "masterControlsPhaseUnlock": true,
+    "phases": [
+      {
+        "id": 1,
+        "title": "Fundamentos da Inteligência de Segurança Pública",
+        "questions": [
+          {
+            "id": "1-1",
+            "text": "Qual é o principal objetivo da Atividade de Inteligência de Segurança Pública?",
+            "options": {
+              "A": "Promover a repressão direta ao crime organizado.",
+              "B": "Gerar conhecimento para assessorar o processo decisório.",
+              "C": "Fortalecer as ações de policiamento ostensivo.",
+              "D": "Monitorar ações de governo para fins eleitorais.",
+              "E": "Realizar abordagens táticas em situações de crise."
+            },
+            "answer": "B"
+          },
+          {
+            "id": "1-2",
+            "text": "Entre os princípios que regem a atividade de inteligência estão:",
+            "options": {
+              "A": "Eficiência e publicidade.",
+              "B": "Autonomia operacional e livre iniciativa.",
+              "C": "Amplitude, sigilo e objetividade.",
+              "D": "Transparência, hierarquia e publicidade.",
+              "E": "Justiça, equidade e democracia."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "1-3",
+            "text": "O Subsistema de Inteligência de Segurança Pública (SISP) foi criado com o objetivo de:",
+            "options": {
+              "A": "Fiscalizar o uso de armamento nas polícias estaduais.",
+              "B": "Regulamentar a atividade de inteligência.",
+              "C": "Coordenar e integrar as atividades de ISP do País.",
+              "D": "Coordenar ações de segurança pública.",
+              "E": "Recrutar agentes para operações especiais."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "1-4",
+            "text": "Qual das opções abaixo representa um produto típico da Atividade de Inteligência de Segurança Pública?",
+            "options": {
+              "A": "Ordem de prisão preventiva.",
+              "B": "Relatório de Conhecimento.",
+              "C": "Relatório de Inteligência.",
+              "D": "Laudo de diligência de campo.",
+              "E": "Relatório de vistoria técnica."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "1-5",
+            "text": "O sigilo na atividade de inteligência existe para:",
+            "options": {
+              "A": "Esconder falhas administrativas.",
+              "B": "Impedir auditorias externas.",
+              "C": "Preservar o órgão, a atividade, seus integrantes e suas ações.",
+              "D": "Atuar à margem da legislação penal.",
+              "E": "Evitar interferência judicial nas operações."
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Histórico, Marcos e Conceitos de Análise de Riscos",
+        "questions": [
+          {
+            "id": "2-1",
+            "text": "Qual marco normativo instituiu oficialmente o SISP?",
+            "options": {
+              "A": "Lei nº 13.675/2018",
+              "B": "Decreto nº 3.695/2000",
+              "C": "Portaria SENASP nº 01/2009",
+              "D": "Decreto nº 11.300/2022",
+              "E": "Lei nº 12.830/2013"
+            },
+            "answer": "B"
+          },
+          {
+            "id": "2-2",
+            "text": "A análise de riscos tem como principal finalidade:",
+            "options": {
+              "A": "Prever a atuação criminal para planejamentos.",
+              "B": "Coletar dados estatísticos.",
+              "C": "Identificar, quantificar e analisar ameaças e vulnerabilidades, apontando alternativas para mitigar e controlar riscos.",
+              "D": "Monitorar gastos das agências.",
+              "E": "Planejar e executar ações repressivas e preventivas."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "2-3",
+            "text": "O conceito moderno de análise de risco aplicado à segurança pública deriva de práticas de:",
+            "options": {
+              "A": "Policiamento comunitário.",
+              "B": "Auditoria contábil.",
+              "C": "Engenharia e defesa civil.",
+              "D": "Patrulhamento ostensivo.",
+              "E": "Controle de fronteiras."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "2-4",
+            "text": "A ISO 31000 é importante porque:",
+            "options": {
+              "A": "Instituiu o SISP e a análise de risco no País.",
+              "B": "Criou o Plano Nacional de ISP.",
+              "C": "Define diretrizes internacionais para gestão de riscos.",
+              "D": "Regulamentou metodologia oficial do Brasil.",
+              "E": "Criou a Rede CIISP como órgão autônomo."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "2-5",
+            "text": "A produção de conhecimento por meio da análise de risco deve:",
+            "options": {
+              "A": "Ser opinativa e aberta ao público.",
+              "B": "Basear-se apenas em experiências anteriores.",
+              "C": "Ser fundamentada em dados, técnica e processo metodológico.",
+              "D": "Substituir decisões do escalão superior.",
+              "E": "Omitir limitações e incertezas."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "2-6",
+            "text": "Na análise de riscos, o risco é função de quais variáveis?",
+            "options": {
+              "A": "Impacto e Reação.",
+              "B": "Gravidade e Tendência.",
+              "C": "Probabilidade e Impacto.",
+              "D": "Tempo e Urgência.",
+              "E": "Custo e Essencialidade."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "2-7",
+            "text": "O elemento 'Vulnerabilidade' está relacionado a:",
+            "options": {
+              "A": "Consequências esperadas.",
+              "B": "Capacidade de ataque do agressor e da vítima.",
+              "C": "Fragilidades internas e insuficiências na segurança física e procedimental.",
+              "D": "Intensidade do impacto e da ameaça.",
+              "E": "Frequência de ocorrências anteriores."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "2-8",
+            "text": "A etapa de 'Identificação de Riscos' envolve:",
+            "options": {
+              "A": "Medição de perdas financeiras.",
+              "B": "Mapeamento e descrição de riscos potenciais com critérios objetivos.",
+              "C": "Planejamento de contramedidas imediatas.",
+              "D": "Reuniões administrativas.",
+              "E": "Controle estatístico."
+            },
+            "answer": "B"
+          },
+          {
+            "id": "2-9",
+            "text": "A etapa final da Análise de Riscos deve priorizar:",
+            "options": {
+              "A": "A omissão dos riscos identificados.",
+              "B": "A comunicação clara e o plano de priorização e tratamento.",
+              "C": "O arquivamento das ameaças.",
+              "D": "A confidencialidade entre pares.",
+              "E": "A centralização no nível operacional."
+            },
+            "answer": "B"
+          },
+          {
+            "id": "2-10",
+            "text": "O elemento 'Consequência' diz respeito a:",
+            "options": {
+              "A": "Probabilidade de ocorrer.",
+              "B": "Fragilidade da estrutura física.",
+              "C": "Efeitos da materialização de um evento indesejado.",
+              "D": "Capacidade ofensiva.",
+              "E": "Nível do risco."
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Ferramentas de Apoio à Análise de Riscos",
+        "questions": [
+          {
+            "id": "3-1",
+            "text": "Qual ferramenta é mais indicada para levantar ideias coletivas na identificação de riscos?",
+            "options": { "A": "Checklist.", "B": "Questionário fechado.", "C": "Brainstorming.", "D": "Matriz SWOT.", "E": "Entrevista estruturada." },
+            "answer": "C"
+          },
+          {
+            "id": "3-2",
+            "text": "O uso da Matriz SWOT permite avaliar:",
+            "options": {
+              "A": "Custos associados às ameaças externas.",
+              "B": "Riscos de uma operação.",
+              "C": "Forças, fraquezas, oportunidades e ameaças.",
+              "D": "Índices de criminalidade.",
+              "E": "Disponibilidade de efetivo."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "3-3",
+            "text": "O Checklist tem como principal objetivo:",
+            "options": {
+              "A": "Reunir sugestões espontâneas.",
+              "B": "Definir cadeia de comando.",
+              "C": "Garantir verificação sistemática de itens relevantes.",
+              "D": "Priorizar riscos por criticidade.",
+              "E": "Avaliar capacidade ofensiva criminosa."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "3-4",
+            "text": "Um questionário estruturado é mais adequado quando se busca:",
+            "options": {
+              "A": "Coletar percepções de forma padronizada.",
+              "B": "Estimular debate informal.",
+              "C": "Explorar alternativas não previstas.",
+              "D": "Garantir sigilo na comunicação.",
+              "E": "Criar plano tático."
+            },
+            "answer": "A"
+          },
+          {
+            "id": "3-5",
+            "text": "Ferramenta mais usada para compreender cenários internos e externos:",
+            "options": { "A": "Brainstorming.", "B": "Matriz SWOT.", "C": "Checklist Operacional.", "D": "Curva ABC.", "E": "Análise de Stakeholders." },
+            "answer": "B"
+          },
+          {
+            "id": "3-6",
+            "text": "Propósito principal do Estudo de Situação:",
+            "options": {
+              "A": "Definir contramedidas imediatas.",
+              "B": "Diagnosticar ambiente, levantar dados e orientar a análise.",
+              "C": "Mensurar perdas financeiras.",
+              "D": "Auditar processos administrativos.",
+              "E": "Estabelecer cadeia de comando."
+            },
+            "answer": "B"
+          },
+          {
+            "id": "3-7",
+            "text": "Prática essencial no Brainstorming para qualidade do resultado:",
+            "options": {
+              "A": "Julgar ideias à medida que surgem.",
+              "B": "Priorizar hierarquia dos líderes.",
+              "C": "Buscar quantidade e construção coletiva.",
+              "D": "Exigir dados e fontes para cada ideia.",
+              "E": "Limitar a duas ideias por pessoa."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "3-8",
+            "text": "O questionário estruturado é útil quando se deseja:",
+            "options": {
+              "A": "Explorar percepções semiestruturadas.",
+              "B": "Padronizar coleta para comparabilidade entre respondentes.",
+              "C": "Incentivar debates abertos com réplicas.",
+              "D": "Captar símbolos e dinâmicas informais.",
+              "E": "Gerar ideias em grande volume sem direção."
+            },
+            "answer": "B"
+          },
+          {
+            "id": "3-9",
+            "text": "O Checklist deve ser aplicado para:",
+            "options": {
+              "A": "Definir prioridades estratégicas de longo prazo.",
+              "B": "Verificar sistematicamente itens e requisitos definidos.",
+              "C": "Levantar hipóteses em incerteza.",
+              "D": "Substituir observação em campo.",
+              "E": "Mensurar ameaça em escala Likert."
+            },
+            "answer": "B"
+          },
+          {
+            "id": "3-10",
+            "text": "Classificação correta como fator interno e externo, respectivamente:",
+            "options": {
+              "A": "Oportunidade e Força.",
+              "B": "Fraqueza e Força.",
+              "C": "Ameaça e Fraqueza.",
+              "D": "Oportunidade e Fraqueza.",
+              "E": "Força e Oportunidade."
+            },
+            "answer": "E"
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Metodologia ARLED",
+        "questions": [
+          {
+            "id": "4-1",
+            "text": "Qual é o foco principal da Metodologia ARLED?",
+            "options": {
+              "A": "Riscos em ambientes cibernéticos.",
+              "B": "Operações rotineiras de policiamento.",
+              "C": "Avaliar riscos em eventos com dignitários.",
+              "D": "Gestão de crises em desastres naturais.",
+              "E": "Segurança orgânica de instituições financeiras."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "4-2",
+            "text": "Na ARLED, o 'Ativo a ser protegido' está relacionado:",
+            "options": {
+              "A": "Ao patrimônio financeiro.",
+              "B": "À estrutura de comando.",
+              "C": "Ao Dignitário (variável Impacto; sua integridade é inegociável).",
+              "D": "Às informações sensíveis.",
+              "E": "Ao tempo de duração do evento."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "4-3",
+            "text": "O 'Estudo de situação' na ARLED envolve:",
+            "options": {
+              "A": "Execução direta de medidas de controle.",
+              "B": "Aplicação do método Delphi.",
+              "C": "Levantamento de dados sobre ambiente, evento e participantes.",
+              "D": "Aplicação da matriz GUT.",
+              "E": "Simulação do evento em ambiente virtual."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "4-4",
+            "text": "Ferramenta essencial na fase inicial da ARLED:",
+            "options": { "A": "Diagrama.", "B": "Brainstorming.", "C": "Curva ABC.", "D": "Análise PESTEL.", "E": "Cadeia de valor." },
+            "answer": "B"
+          },
+          {
+            "id": "4-5",
+            "text": "Tratamento dos riscos na ARLED pode incluir:",
+            "options": {
+              "A": "Apenas transferência para seguradoras.",
+              "B": "Classificação em sistêmicos e não sistêmicos.",
+              "C": "Mitigação, aceitação, transferência ou redução.",
+              "D": "Apenas aceitar riscos de baixo impacto.",
+              "E": "Resposta policial imediata como única alternativa."
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Metodologia ARSO",
+        "questions": [
+          {
+            "id": "5-1",
+            "text": "Principal objetivo da ARSO:",
+            "options": {
+              "A": "Avaliar riscos de segurança orgânica em instituições.",
+              "B": "Planejar ações operacionais em campo.",
+              "C": "Organizar eventos com autoridades.",
+              "D": "Investigar crimes cibernéticos complexos.",
+              "E": "Proteger informações sigilosas."
+            },
+            "answer": "A"
+          },
+          {
+            "id": "5-2",
+            "text": "Segurança orgânica, conforme a ARSO, protege quais ativos?",
+            "options": {
+              "A": "Apenas estruturas físicas.",
+              "B": "Somente pessoas e documentos.",
+              "C": "Tangíveis e intangíveis: pessoas, estruturas, informações e material.",
+              "D": "Exclusivamente equipamentos tecnológicos.",
+              "E": "Recursos financeiros."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "5-3",
+            "text": "Na ARSO, a análise de vulnerabilidade considera:",
+            "options": {
+              "A": "Histórico de incidentes no entorno.",
+              "B": "Custo-benefício de nova tecnologia.",
+              "C": "Riscos decorrentes de falhas nos sistemas de proteção existentes.",
+              "D": "Probabilidade de evento meteorológico.",
+              "E": "Resistência institucional à mudança."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "5-4",
+            "text": "Entre os critérios avaliados do Ativo na ARSO está:",
+            "options": {
+              "A": "Grau de envolvimento político do gestor.",
+              "B": "Quantidade de servidores no setor.",
+              "C": "Essencialidade do ativo para o funcionamento da instituição.",
+              "D": "Tempo de resposta à emergência.",
+              "E": "Impacto ambiental das atividades."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "5-5",
+            "text": "Ao final da análise ARSO, recomenda-se:",
+            "options": {
+              "A": "Elaborar apenas um relatório executivo.",
+              "B": "Arquivar a análise para consultas futuras.",
+              "C": "Relatório de Análise de Risco com recomendações institucionais.",
+              "D": "Encaminhar o resultado à imprensa.",
+              "E": "Adotar medidas repressivas imediatas."
+            },
+            "answer": "C"
+          }
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Metodologia ARPOP",
+        "questions": [
+          {
+            "id": "6-1",
+            "text": "A Metodologia ARPOP foi desenvolvida para:",
+            "options": {
+              "A": "Avaliar riscos ambientais em reservas.",
+              "B": "Medir eficiência de programas.",
+              "C": "Apoiar o planejamento de operações policiais.",
+              "D": "Proteger redes de comunicação em tempo real.",
+              "E": "Avaliar segurança cibernética."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "6-2",
+            "text": "Na ARPOP, 'Probabilidade' é composta por:",
+            "options": {
+              "A": "Conseqüência e Ameaça.",
+              "B": "Vulnerabilidade e Capacidade.",
+              "C": "Ameaça e Vulnerabilidade.",
+              "D": "Substituibilidade e Custo.",
+              "E": "Impacto e Urgência."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "6-3",
+            "text": "O elemento 'Impacto' na ARPOP é composto por:",
+            "options": {
+              "A": "Ativo e Capacidade.",
+              "B": "Ativo e Consequência.",
+              "C": "Custo e Substituibilidade.",
+              "D": "Planejamento e Execução.",
+              "E": "Recursos Humanos e Materiais."
+            },
+            "answer": "B"
+          },
+          {
+            "id": "6-4",
+            "text": "Na análise do Ativo na ARPOP, critérios principais:",
+            "options": {
+              "A": "Ações adversas e impacto financeiro.",
+              "B": "Capacidade e acessibilidade.",
+              "C": "Substituibilidade e custo de reposição.",
+              "D": "Visibilidade pública e criticidade.",
+              "E": "Nível hierárquico e tempo de exposição."
+            },
+            "answer": "C"
+          },
+          {
+            "id": "6-5",
+            "text": "Ausência de reconhecimento prévio do local em uma operação policial representa:",
+            "options": {
+              "A": "Elemento de ameaça.",
+              "B": "Fator externo inevitável.",
+              "C": "Indicativo de impacto reduzido.",
+              "D": "Uma vulnerabilidade no planejamento.",
+              "E": "Um ativo intangível da missão."
+            },
+            "answer": "D"
+          }
+        ]
+      }
+    ]
+  },
+  "popups": {
+    "milestones": {
+      "streak3": "Excelente! 3 acertos seguidos! 🔥",
+      "phaseReady": "Você está a um passo de concluir a fase. Continue!",
+      "top3": "Você entrou no Top 3! 🏅",
+      "phaseCompleted": "Fase concluída! Aguarde o Mestre liberar a próxima."
+    }
+  }
+}
